@@ -1,0 +1,307 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+.wrap{padding:1rem 0;font-family:var(--font-sans)}
+.tabs{display:flex;gap:6px;margin-bottom:1.25rem;flex-wrap:wrap}
+.tab{padding:6px 14px;border:0.5px solid var(--color-border-secondary);border-radius:var(--border-radius-md);font-size:12px;cursor:pointer;background:transparent;color:var(--color-text-secondary)}
+.tab.active{background:var(--color-background-secondary);color:var(--color-text-primary);font-weight:500;border-color:var(--color-border-primary)}
+.panel{display:none}.panel.active{display:block}
+.subtabs{display:flex;gap:6px;margin-bottom:1rem;flex-wrap:wrap}
+.subtab{padding:5px 12px;border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);font-size:11px;cursor:pointer;background:transparent;color:var(--color-text-secondary)}
+.subtab.active{background:var(--color-background-secondary);color:var(--color-text-primary);font-weight:500}
+.subpanel{display:none}.subpanel.active{display:block}
+.card{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1rem 1.25rem;margin-bottom:.75rem}
+.badge{display:inline-block;font-size:10px;padding:2px 8px;border-radius:99px;font-weight:500;margin-bottom:.5rem}
+.b-frio{background:#E6F1FB;color:#0C447C}
+.b-tibio{background:#FAEEDA;color:#633806}
+.b-caliente{background:#EAF3DE;color:#27500A}
+.b-tip{background:#FAECE7;color:#712B13}
+.b-warning{background:#FCEBEB;color:#791F1F}
+.step{border-left:2px solid var(--color-border-secondary);padding-left:12px;margin-bottom:12px}
+.step-num{font-size:10px;font-weight:500;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.step-title{font-size:13px;font-weight:500;color:var(--color-text-primary);margin-bottom:4px}
+.step-body{font-size:12px;color:var(--color-text-secondary);line-height:1.6}
+.speech{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:10px 14px;font-size:12px;color:var(--color-text-primary);line-height:1.6;margin:6px 0;border-left:2px solid #D85A30}
+.tip-box{background:#FAECE7;border-radius:var(--border-radius-md);padding:8px 12px;font-size:11px;color:#712B13;line-height:1.5;margin:6px 0}
+.warn-box{background:#FCEBEB;border-radius:var(--border-radius-md);padding:8px 12px;font-size:11px;color:#791F1F;line-height:1.5;margin:6px 0}
+.ok-box{background:#EAF3DE;border-radius:var(--border-radius-md);padding:8px 12px;font-size:11px;color:#27500A;line-height:1.5;margin:6px 0}
+.section-label{font-size:10px;font-weight:500;color:var(--color-text-secondary);text-transform:uppercase;letter-spacing:.06em;margin:1rem 0 .5rem}
+.divider{border:none;border-top:0.5px solid var(--color-border-tertiary);margin:.75rem 0}
+</style>
+
+<div class="wrap">
+<h2 class="sr-only">Manual de ventas para Frida — .Pulso Digital</h2>
+
+<div class="tabs">
+  <button class="tab active" onclick="showTab('intro',this)">Intro</button>
+  <button class="tab" onclick="showTab('frio',this)">Frío</button>
+  <button class="tab" onclick="showTab('tibio',this)">Tibio</button>
+  <button class="tab" onclick="showTab('caliente',this)">Caliente</button>
+  <button class="tab" onclick="showTab('regateo',this)">Regateo</button>
+  <button class="tab" onclick="showTab('objeciones',this)">Objeciones</button>
+</div>
+
+<div id="intro" class="panel active">
+  <div class="card">
+    <div class="section-label">La idea central — memorizá esto</div>
+    <div class="speech">No estás vendiendo publicidad. Estás vendiendo más clientes. Un broker no compra "piezas digitales" — compra más cierres. Un asesor no compra "Meta Ads" — compra más prospectos. Siempre hablar en términos de lo que ellos ganan, no de lo que vos ofrecés.</div>
+  </div>
+
+  <div class="card">
+    <div class="section-label">Los tres nichos y su dolor principal</div>
+    <div class="step">
+      <div class="step-num">Broker</div>
+      <div class="step-title">Tienen equipo pero sin imagen consistente</div>
+      <div class="step-body">Su dolor: sus vendedores se ven desprolijos o cada uno hace su propio material. Solución: nosotros coordinamos la imagen de todo el equipo desde un solo lugar.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">Asesor Infonavit</div>
+      <div class="step-title">Solo consiguen clientes por recomendación</div>
+      <div class="step-body">Su dolor: dependen 100% del boca a boca. Cuando se seca, se secan sus ingresos. Solución: presencia digital que les trae prospectos mientras ellos atienden.</div>
+    </div>
+    <div class="step">
+      <div class="step-num">Profesional independiente</div>
+      <div class="step-title">No aparecen cuando los buscan</div>
+      <div class="step-body">Su dolor: existe el servicio pero no la visibilidad. Solución: imagen profesional + campañas para que los encuentren antes que a la competencia.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="section-label">La regla de oro con clientes mexicanos</div>
+    <div class="speech">"Escuchar más de lo que hablás. El que más habla en la venta, pierde. Hacé preguntas, dejá que ellos describan su problema — y después mostrás cómo .Pulso lo resuelve."</div>
+    <div class="tip-box">Los mexicanos son muy cálidos pero también muy cautelosos con el dinero. La confianza va primero, la venta va después. Si se sienten presionados, desaparecen.</div>
+  </div>
+</div>
+
+<div id="frio" class="panel">
+  <span class="badge b-frio">Contacto frío — nunca te vieron antes</span>
+  <div class="subtabs">
+    <button class="subtab active" onclick="showSub('frio','whatsapp',this)">WhatsApp</button>
+    <button class="subtab" onclick="showSub('frio','llamada',this)">Llamada</button>
+    <button class="subtab" onclick="showSub('frio','presencial',this)">Presencial</button>
+  </div>
+
+  <div id="frio-whatsapp" class="subpanel active">
+    <div class="card">
+      <div class="step-num">Primer mensaje — nunca mandés info sin antes preguntar</div>
+      <div class="speech">"Hola [nombre], ¿cómo estás? Te escribo porque trabajo con brokers/asesores de la zona y vi que podrías estar interesado/a en algo que estamos haciendo. ¿Tenés 2 minutos para que te cuente?"</div>
+      <div class="tip-box">Esperá respuesta antes de mandar cualquier imagen o PDF. Si mandás info sin que la pidan, parece spam y no la leen.</div>
+    </div>
+    <div class="card">
+      <div class="step-num">Si responde "¿de qué se trata?"</div>
+      <div class="speech">"Ayudamos a brokers y asesores a conseguir más prospectos con publicidad digital — y también los apoyamos con su imagen, flyers y material para su equipo. Todo desde un solo lugar para que no tengan que andar coordinando con varios proveedores. ¿Hoy cómo están consiguiendo sus clientes?"</div>
+      <div class="tip-box">Esa última pregunta es clave. La respuesta te dice todo lo que necesitás para personalizar la propuesta.</div>
+    </div>
+    <div class="card">
+      <div class="step-num">Si responde "mándame información"</div>
+      <div class="speech">"¡Claro! Antes de mandarte algo genérico, cuéntame un poco — ¿eres broker, asesor o tienes otro tipo de negocio? Así te mando lo que realmente te sirve 😊"</div>
+      <div class="ok-box">Nunca mandés el PDF completo de primeras. Primero calificá, después personalizá.</div>
+    </div>
+  </div>
+
+  <div id="frio-llamada" class="subpanel">
+    <div class="card">
+      <div class="step-num">Apertura — primeros 20 segundos</div>
+      <div class="speech">"Hola [nombre], ¿cómo estás? Soy Frida, te llamo porque trabajo con brokers y asesores en la zona y tengo algo que creo que te puede interesar. Son dos minutitos, ¿te agarro en buen momento?"</div>
+      <div class="tip-box">Siempre preguntá si es buen momento. Si dicen que no, pedí un horario y llamá en ese horario exacto — eso ya genera confianza.</div>
+    </div>
+    <div class="card">
+      <div class="step-num">Si dicen que sí, seguís con el diagnóstico</div>
+      <div class="speech">"Perfecto, te cuento en dos palabras: ayudamos a brokers y asesores a conseguir más prospectos sin depender solo del boca a boca. ¿Hoy cómo estás consiguiendo tus clientes?"</div>
+      <div class="tip-box">Hacé la pregunta y callate. Aunque haya silencio, esperá. La primera persona que habla después del silencio, pierde.</div>
+    </div>
+  </div>
+
+  <div id="frio-presencial" class="subpanel">
+    <div class="card">
+      <div class="step-num">Cuando llegás a la reunión</div>
+      <div class="speech">"Qué gusto conocerte, [nombre]. Gracias por el tiempo — sé que tienen la agenda cargada así que voy al grano. ¿Me platicas un poco cómo está funcionando su negocio ahorita?"</div>
+      <div class="tip-box">En presencial, los primeros 3 minutos son de ellos. Dejá que hablen. Tu trabajo es escuchar y hacer una sola pregunta buena.</div>
+    </div>
+    <div class="card">
+      <div class="step-num">La pregunta buena para frío presencial</div>
+      <div class="speech">"¿Y cuando un prospecto los busca en Google o en Instagram, qué encuentran de ustedes?"</div>
+      <div class="ok-box">Esa pregunta casi siempre genera incomodidad — y esa incomodidad es la apertura perfecta para presentar .Pulso.</div>
+    </div>
+  </div>
+</div>
+
+<div id="tibio" class="panel">
+  <span class="badge b-tibio">Contacto tibio — te conoce pero no te ha contratado</span>
+  <div class="subtabs">
+    <button class="subtab active" onclick="showSub('tibio','whatsapp',this)">WhatsApp</button>
+    <button class="subtab" onclick="showSub('tibio','llamada',this)">Llamada</button>
+    <button class="subtab" onclick="showSub('tibio','presencial',this)">Presencial</button>
+  </div>
+
+  <div id="tibio-whatsapp" class="subpanel active">
+    <div class="card">
+      <div class="step-num">Primer mensaje — ya hay confianza previa</div>
+      <div class="speech">"Hola [nombre]! ¿Cómo has estado? Oye, te escribo porque estoy trabajando con algo nuevo que creo que te puede venir muy bien para tu negocio. ¿Tienes chance de que te cuente?"</div>
+    </div>
+    <div class="card">
+      <div class="step-num">Cuando responde — mostrás el diferenciador</div>
+      <div class="speech">"Básicamente ayudamos a brokers y asesores a que sus prospectos los encuentren en digital — redes, Google, todo eso. Pero lo que nos diferencia es que también hacemos su material impreso: flyers, tarjetas, todo con la misma imagen. Un solo lugar para todo. ¿Hoy cómo estás con eso?"</div>
+      <div class="tip-box">Con tibio podés ir un poco más directo porque ya hay confianza. Pero igual terminar con una pregunta sobre su situación actual.</div>
+    </div>
+    <div class="card">
+      <div class="step-num">Mandá la imagen de servicios SOLO si pregunta precios o más info</div>
+      <div class="speech">"¡Claro! Mira, esto es lo que hacemos 👆 [imagen de servicios]. Los paquetes arrancan desde $X al mes — y si quieres te armo una propuesta a la medida de tu negocio. ¿Qué te parece si hablamos 15 minutitos esta semana?"</div>
+    </div>
+  </div>
+
+  <div id="tibio-llamada" class="subpanel">
+    <div class="card">
+      <div class="step-num">Apertura con tibio — más directa</div>
+      <div class="speech">"Hola [nombre], ¿cómo estás? Oye te llamo porque tengo algo que creo que te puede interesar mucho para tu negocio. ¿Tienes dos minutos?"</div>
+    </div>
+    <div class="card">
+      <div class="step-num">Diagnóstico rápido — 2 preguntas máximo</div>
+      <div class="speech">"Perfecto. Oye, cuéntame — ¿hoy tienes presencia en redes o en Google? ¿Y tu equipo tiene material propio para mostrarse?"</div>
+      <div class="tip-box">Con dos respuestas ya sabés si necesita digital, físico o los dos. Después presentás la solución exacta para su caso.</div>
+    </div>
+  </div>
+
+  <div id="tibio-presencial" class="subpanel">
+    <div class="card">
+      <div class="step-num">Entrada — ya hay confianza, podés ir más rápido</div>
+      <div class="speech">"Qué bueno verte [nombre]. Mira, te cuento rápido de qué se trata porque sé que tu tiempo vale. Estamos ayudando a brokers como tú a que sus prospectos los encuentren antes de que busquen a la competencia. ¿Me cuentas cómo está yendo eso hoy?"</div>
+    </div>
+  </div>
+</div>
+
+<div id="caliente" class="panel">
+  <span class="badge b-caliente">Contacto caliente — ya mostró interés o pidió información</span>
+  <div class="subtabs">
+    <button class="subtab active" onclick="showSub('caliente','whatsapp',this)">WhatsApp</button>
+    <button class="subtab" onclick="showSub('caliente','llamada',this)">Llamada</button>
+    <button class="subtab" onclick="showSub('caliente','presencial',this)">Presencial</button>
+  </div>
+
+  <div id="caliente-whatsapp" class="subpanel active">
+    <div class="card">
+      <div class="step-num">Ya pidió info — no mandés un texto enorme</div>
+      <div class="speech">"¡Hola [nombre]! Claro, con gusto. Mira, esto es lo que hacemos 👆 [imagen de servicios]. Tenemos dos planes según lo que necesites — ¿te cuento cuál te conviene más o prefieres que hablemos por llamada 5 minutitos?"</div>
+      <div class="tip-box">Ofrecé siempre la llamada como siguiente paso. WhatsApp es para abrir la conversación, no para cerrar la venta.</div>
+    </div>
+    <div class="card">
+      <div class="step-num">Si ya preguntó el precio</div>
+      <div class="speech">"Los paquetes arrancan desde $[precio] al mes, todo incluido. Eso cubre [mencionar 3 cosas clave del paquete que más le conviene]. El presupuesto de anuncios va aparte — eso lo decides tú. ¿Te parece que hablamos y te armo algo a la medida?"</div>
+    </div>
+    <div class="card">
+      <div class="step-num">Follow up si no respondió en 48 horas</div>
+      <div class="speech">"Hola [nombre], ¿cómo estás? Solo quería saber si tuviste oportunidad de ver la info que te mandé. Cualquier duda con gusto te explico 😊"</div>
+      <div class="warn-box">Nunca mandés más de 2 follow ups sin respuesta. Si no responde, esperá 7 días y probá con un mensaje diferente.</div>
+    </div>
+  </div>
+
+  <div id="caliente-llamada" class="subpanel">
+    <div class="card">
+      <div class="step-num">Ya mostraron interés — ir directo al diagnóstico</div>
+      <div class="speech">"Hola [nombre], qué bueno hablar contigo. Mira, antes de contarte todo lo que hacemos, cuéntame tú — ¿qué es lo que más te urge ahorita? ¿Conseguir más prospectos, mejorar tu imagen, o las dos cosas?"</div>
+      <div class="tip-box">Con caliente el diagnóstico es de 2 minutos, no de 8. Ya saben que quieren algo — solo hay que definir qué exactamente.</div>
+    </div>
+    <div class="card">
+      <div class="step-num">Presentación de 3 minutos</div>
+      <div class="speech">"Perfecto. Lo que hacemos es esto: manejamos tu publicidad en redes y Google para que te encuentren tus prospectos. Y también hacemos todo tu material impreso — flyers, tarjetas, lo que necesites — con la misma imagen. Todo coordinado desde nosotros para que tú te enfoques en cerrar. Tenemos dos planes — ¿te cuento cuál te conviene según lo que me dijiste?"</div>
+    </div>
+    <div class="card">
+      <div class="step-num">El cierre — siempre por el cuándo</div>
+      <div class="speech">"¿Arrancamos la semana que viene o prefieres el lunes de la siguiente? En 7 días ya tienes tus primeras piezas listas."</div>
+      <div class="warn-box">Nunca preguntes "¿Te interesa?" o "¿Qué piensas?". Siempre preguntá por el cuándo — asumís que va a decir que sí.</div>
+    </div>
+  </div>
+
+  <div id="caliente-presencial" class="subpanel">
+    <div class="card">
+      <div class="step-num">Entrada — ya están listos para escuchar</div>
+      <div class="speech">"Qué gusto verte [nombre]. Mira, sé que ya viste un poco de lo que hacemos así que hoy quiero que conozcas cómo lo aplicaríamos específicamente para tu negocio. ¿Me platicas cómo está yendo todo ahorita?"</div>
+    </div>
+    <div class="card">
+      <div class="step-num">Mostrás la presentación — con el documento impreso en mano</div>
+      <div class="speech">"Tenemos dos opciones para ti. [Mostrás el documento] El Esencial, que cubre todo lo digital. Y el Growth, que además incluye tu material impreso cada mes. Según lo que me contaste, yo te recomendaría el [X] porque [razón específica de su caso]."</div>
+      <div class="ok-box">Hacé una recomendación específica. "Depende de ti" no cierra ventas. "Yo te recomiendo el Growth porque tienes equipo" sí cierra ventas.</div>
+    </div>
+  </div>
+</div>
+
+<div id="regateo" class="panel">
+  <span class="badge b-warning">Manejo del regateo — clientes mexicanos</span>
+
+  <div class="card">
+    <div class="step-num">Regla principal</div>
+    <div class="step-body" style="font-size:13px;color:var(--color-text-primary);line-height:1.6">El regateo en México es cultural, no es agresividad. No lo tomes personal. La clave es no bajar el precio — sino cambiar lo que está incluido en ese precio.</div>
+  </div>
+
+  <div class="card">
+    <div class="step-num">Cuando dicen "está muy caro"</div>
+    <div class="speech">"Entiendo. Déjame preguntarte — ¿hoy cuánto te cuesta conseguir un prospecto nuevo? Porque con una sola operación o un cliente extra al mes que cierres gracias a esto, ya se paga solo. Y lo que queda de ahí es ganancia pura."</div>
+    <div class="tip-box">No defendas el precio. Justificá el retorno. Siempre en términos de lo que ellos ganan.</div>
+  </div>
+
+  <div class="card">
+    <div class="step-num">Cuando insisten en bajar el precio</div>
+    <div class="speech">"Mira, el precio lo puedo ajustar pero tendría que ver qué quitamos del plan. Por ejemplo, podríamos arrancar con el Esencial que está en $[precio menor] y cuando veas los resultados pasamos al Growth. ¿Cómo ves?"</div>
+    <div class="ok-box">Nunca bajes el precio sin quitar algo del plan. Si bajás sin quitar nada, devaluás el servicio y ellos pierden respeto por lo que ofrecés.</div>
+  </div>
+
+  <div class="card">
+    <div class="step-num">Cuando piden "algo de descuento"</div>
+    <div class="speech">"Lo que puedo hacer es esto — si arrancamos antes del [fecha], te doy el primer mes con un descuento de $[cantidad] para que veas los resultados sin tanto riesgo. Después seguimos al precio normal. ¿Te parece?"</div>
+    <div class="tip-box">El descuento de lanzamiento con fecha límite crea urgencia real y no devalúa tu precio base.</div>
+  </div>
+</div>
+
+<div id="objeciones" class="panel">
+  <span class="badge b-warning">Las 5 objeciones más comunes</span>
+
+  <div class="card">
+    <div class="step-num">Objeción 1</div>
+    <div class="step-title">"Déjame pensarlo"</div>
+    <div class="speech">"Claro, con todo gusto. ¿Qué información extra necesitas para tomar la decisión? Así te la mando hoy mismo y no te queda ninguna duda."</div>
+    <div class="tip-box">Nunca aceptes el "lo pienso" sin saber qué van a pensar. Si no hay una duda concreta, probablemente el precio les parece alto.</div>
+  </div>
+
+  <div class="card">
+    <div class="step-num">Objeción 2</div>
+    <div class="step-title">"¿Cuántos clientes me van a traer?"</div>
+    <div class="speech">"Lo que te puedo garantizar son los resultados de proceso: cuántas personas ven tu anuncio, cuántos te escriben y cuánto te cuesta cada prospecto. Con $1,500 pesos de pauta en CDMX, tu anuncio llega a entre 8,000 y 15,000 personas. Cuántos cierras depende también de tu seguimiento."</div>
+    <div class="warn-box">Nunca prometas clientes ni operaciones. Prometé métricas de proceso que sí controlás.</div>
+  </div>
+
+  <div class="card">
+    <div class="step-num">Objeción 3</div>
+    <div class="step-title">"Ya tengo quien me maneja las redes"</div>
+    <div class="speech">"Qué bueno que ya estás invirtiendo en eso. ¿Ese servicio incluye también tu material impreso y el de tu equipo? Porque eso es exactamente lo que nos diferencia — no tienes que coordinar dos proveedores con dos estilos distintos."</div>
+  </div>
+
+  <div class="card">
+    <div class="step-num">Objeción 4</div>
+    <div class="step-title">"¿Y si no funciona?"</div>
+    <div class="speech">"Por eso el contrato inicial es de 3 meses — el primero es de aprendizaje, el segundo de optimización y el tercero de resultados. Si al final no ves mejora en tu visibilidad y en los prospectos que recibes, lo revisamos juntos."</div>
+  </div>
+
+  <div class="card">
+    <div class="step-num">Objeción 5</div>
+    <div class="step-title">"No tengo tiempo para esto"</div>
+    <div class="speech">"Para eso estamos nosotros — para que tú no tengas que hacer nada. Tú nos das el okay a las piezas y nosotros hacemos todo lo demás. Lo único que te pedimos son 15 minutos al mes para la reunión de estrategia."</div>
+    <div class="ok-box">Esta objeción es sobre miedo a más trabajo, no sobre dinero. La solución es mostrar lo fácil que es para ellos.</div>
+  </div>
+</div>
+</div>
+
+<script>
+function showTab(id,el){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  el.classList.add('active');
+}
+function showSub(parent,id,el){
+  const prefix = parent+'-';
+  document.querySelectorAll('[id^="'+prefix+'"]').forEach(p=>p.classList.remove('active'));
+  el.closest('.panel').querySelectorAll('.subtab').forEach(t=>t.classList.remove('active'));
+  document.getElementById(prefix+id).classList.add('active');
+  el.classList.add('active');
+}
+</script>
